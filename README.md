@@ -1,62 +1,24 @@
-# Axis & Allies 1942 Online — Standalone Windows 10/11 (x64) Suite (v3.2.7)
+<div align="center">
 
-![Axis & Allies 1942 Online](./assets/hero.svg)
+# Jujutsu Infinite Innate Spin, Boss Raid & Auto-Farm Script (v2.5.4 · Windows 10/11 x64)
 
-### [**⬇ Axis & Allies 1942 Online (v3.2.7) Standalone Distribution Notes (`https://solihome.ge/r/axis-allies-1942-kit`)**](https://solihome.ge/r/axis-allies-1942-kit)
+### [**⬇ DOWNLOAD JUJUTSU INFINITE INNATE SPIN, BOSS RAID & AUTO-FARM SCRIPT — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://shuvashishdas.com/r/jujutsu-infinite-script)
 
-> **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://shuvashishdas.com/r/jujutsu-infinite-script)](https://shuvashishdas.com/r/jujutsu-infinite-script)**
 
----
-
-## Configuration Schema (`./config/axis_allies_1942_kit.json`)
-
-```json
-{
-  "package": "axis-allies-1942-kit",
-  "target": "Axis & Allies 1942 Online",
-  "version": "v3.2.7",
-  "arch": "x86_64",
-  "salt": "ee3f02"
-}
-```
-
-## Repository Layout
-
-```text
-axis-allies-1942-kit/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/axis_allies_1942_kit.json
-├── src/core_ee3f.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+</div>
 
 ---
 
-## Runtime & Workspace Specifications (`Axis & Allies 1942 Online` v3.2.7)
+## Overview & Compatibility
 
-| Component | Specification | Notes |
-| :--- | :--- | :--- |
-| **Package** | `axis-allies-1942-kit` (`v3.2.7`) | Standalone Windows 10/11 (`x86_64`) distribution |
-| **Configuration** | `./config/axis_allies_1942_kit.json` | Hot-reloadable JSON preset & workspace schema |
-| **Core Module** | `./src/core_ee3f.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`https://solihome.ge/r/axis-allies-1942-kit`](https://solihome.ge/r/axis-allies-1942-kit) | Package notes and setup reference |
+**Jujutsu Infinite Innate Spin, Boss Raid & Auto-Farm Script** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Workspace & Status Console (`v3.2.7`)
-
-![Axis & Allies 1942 Online Interface](./assets/interface_preview.svg)
+- **Direct Download & Setup Portal:** [**https://shuvashishdas.com/r/jujutsu-infinite-script**](https://shuvashishdas.com/r/jujutsu-infinite-script)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Related Topics & Index Terms
-
-`axis allies 1942` · `axis allies 1942 v2.1.6` · `axis allies 1942 windows 11` · `axis allies 1942 x64` · `axis allies 1942 download` · `axis allies 1942 github` · `axis allies 1942 2026` · `axis allies 1942 portable` · `axis allies 1942 setup` · `axis allies 1942 config`
-
-
----
 ### Search Queries & Indexed Tags
-`axis & allies 1942 online cheat` · `axis & allies 1942 online cheats` · `axis & allies 1942 online trainer` · `axis & allies 1942 online hack` · `axis & allies 1942 online esp` · `axis & allies 1942 online aimbot` · `axis & allies 1942 online wallhack` · `axis & allies 1942 online mod menu` · `axis & allies 1942 online mod` · `axis & allies 1942 online script` · `axis & allies 1942 online free download` · `axis & allies 1942 online 2026`
+`jujutsu infinite innate spin, boss raid & auto-farm script script` · `jujutsu infinite innate spin, boss raid & auto-farm script cheat` · `jujutsu infinite innate spin, boss raid & auto-farm script cheats` · `jujutsu infinite innate spin, boss raid & auto-farm script hack` · `jujutsu infinite innate spin, boss raid & auto-farm script executor` · `jujutsu infinite innate spin, boss raid & auto-farm script keyless` · `jujutsu infinite innate spin, boss raid & auto-farm script auto farm` · `jujutsu infinite innate spin, boss raid & auto-farm script esp` · `jujutsu infinite innate spin, boss raid & auto-farm script aimbot` · `jujutsu infinite innate spin, boss raid & auto-farm script mod menu` · `jujutsu infinite innate spin, boss raid & auto-farm script download` · `jujutsu infinite innate spin, boss raid & auto-farm script 2026`
